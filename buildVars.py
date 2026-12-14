@@ -13,7 +13,7 @@ addon_info = AddonInfo(
 	addon_name="unicodeBrailleInput",
 	addon_summary=_("Unicode Braille Input"),
 	addon_description=_("Utilities to convert text to Unicode braille"),
-	addon_version="5.0.2",
+	addon_version="5.1.0",
 	addon_changelog=_(""),
 	addon_author=(
 		"Leonard de Ruijter <alderuijter@gmail.com>, "
@@ -23,7 +23,7 @@ addon_info = AddonInfo(
 	addon_url="https://github.com/LeonarddeR/unicodebrailleinput",
 	addon_sourceURL="https://github.com/LeonarddeR/unicodebrailleinput",
 	addon_docFileName="readme.html",
-	addon_minimumNVDAVersion="2024.3",
+	addon_minimumNVDAVersion="2025.1",
 	addon_lastTestedNVDAVersion="2026.3",
 	addon_updateChannel=None,
 	addon_license=None,

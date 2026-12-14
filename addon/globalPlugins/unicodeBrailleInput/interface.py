@@ -16,6 +16,7 @@ import gui.guiHelper
 import louis
 import wx
 from api import copyToClip
+from gui.message import DialogType, MessageDialog
 from ui import message
 from utils.displayString import DisplayStringIntEnum
 
@@ -226,10 +227,11 @@ class BrailleInputDialog(gui.SettingsDialog):
 			label=_("I&mport..."),
 		)
 		self.importButton.Bind(wx.EVT_BUTTON, self._onImport)
+		sizerHelper.addItem(self.importButton)
 
 		assert braille.handler is not None
 		inputTypeChoices = [t.displayString for t in InputType]
-		if brailleInput.handler.table == braille.handler.table or brailleInput.handler.table.output:
+		if brailleInput.handler.table == braille.handler.table or not brailleInput.handler.table.output:
 			inputTypeChoices.pop()
 		self._inputTypeComboBox = sizerHelper.addLabeledControl(
 			# Translators: the label of the combo box to choose the input type.
@@ -237,7 +239,9 @@ class BrailleInputDialog(gui.SettingsDialog):
 			wx.Choice,
 			choices=inputTypeChoices,
 		)
-		self._inputTypeComboBox.Selection = _Cache.inputType
+		self._inputTypeComboBox.Selection = (
+			_Cache.inputType if _Cache.inputType < self._inputTypeComboBox.GetCount() else InputType.DOTS
+		)
 		outputTypeChoices = [t.displayString for t in OutputType]
 		self._outputTypeComboBox = sizerHelper.addLabeledControl(
 			# Translators: the label of the radio box to choose the output type.
@@ -283,18 +287,23 @@ class BrailleInputDialog(gui.SettingsDialog):
 			with open(filename, encoding="UTF-8") as f:
 				val = f.read()
 		except OSError as e:
-			gui.messageBox(
-				# Translators: Dialog text presented when NVDA can't import a file.
-				_("Error importing file: {e}").format(e.strerror),
-				# Translators: the title of an error message dialog
-				_("Error"),
-				style=wx.OK | wx.ICON_ERROR,
-				parent=self,
-			)
-			return
+			reason = e.strerror
+		except UnicodeDecodeError:
+			# Translators: Reason given when an imported file is not UTF-8 text.
+			reason = _("the file is not UTF-8 text")
 		else:
 			self._brailleTextEdit.SetValue(val)
-			self._inputTypeComboBox.Selection = 1
+			if self._inputTypeComboBox.Selection == InputType.DOTS:
+				self._inputTypeComboBox.Selection = InputType.TEXT_OUTPUT_TABLE
+			return
+		MessageDialog(
+			self,
+			# Translators: Dialog text presented when NVDA can't import a file.
+			_("Error importing file: {e}").format(e=reason),
+			# Translators: the title of an error message dialog
+			_("Error"),
+			dialogType=DialogType.ERROR,
+		).ShowModal()
 
 	def _exportToFile(self, contents: str, outputType: OutputType):
 		wildcard = (
@@ -314,19 +323,21 @@ class BrailleInputDialog(gui.SettingsDialog):
 			with open(filename, "wb") as f:
 				f.write(contents.encode(encoding))
 		except OSError as e:
-			gui.messageBox(
+			MessageDialog(
+				self,
 				# Translators: Dialog text presented when NVDA can't export a file.
-				_("Error exporting file: {e}").format(e.strerror),
+				_("Error exporting file: {e}").format(e=e.strerror),
 				# Translators: the title of an error message dialog
 				_("Error"),
-				style=wx.OK | wx.ICON_ERROR,
-				parent=self,
-			)
+				dialogType=DialogType.ERROR,
+			).ShowModal()
 			return None
 		return filename
 
 	def _enterActivatesOk_ctrlSActivatesApply(self, evt):
-		if self._inputTypeComboBox.Selection > 0 and evt.KeyCode in (wx.WXK_RETURN, wx.WXK_NUMPAD_ENTER):
+		if evt.KeyCode in (wx.WXK_RETURN, wx.WXK_NUMPAD_ENTER) and (
+			self._inputTypeComboBox.Selection != InputType.DOTS or isinstance(self.FindFocus(), wx.Button)
+		):
 			evt.Skip()
 			return
 		super()._enterActivatesOk_ctrlSActivatesApply(evt)
@@ -340,29 +351,39 @@ class BrailleInputDialog(gui.SettingsDialog):
 		outputType = OutputType(self._outputTypeComboBox.GetSelection())
 		exportType = ExportType(self._exportTypeComboBox.GetSelection())
 		regularSpace = self._regularSpaceChk.GetValue()
+		useRegularSpace = regularSpace and outputType == OutputType.UNICODE
 		try:
+			if not value.strip():
+				# Translators: Error message displayed when the input is empty.
+				raise ValueError(_("There is nothing to convert."))
 			match inputType:
 				case InputType.DOTS:
-					value = dotsToUnicode(value, regularSpace)
+					value = dotsToUnicode(value, useRegularSpace)
 					value = postProcessUnicode(value, outputType)
 				case InputType.TEXT_INPUT_TABLE | InputType.TEXT_OUTPUT_TABLE:
 					lines = value.splitlines()
 					table = getTranslationTable(inputType).fileName
 					mode = louis.dotsIO | louis.ucBrl
 					value = os.linesep.join(
-						postProcessUnicode(translateText(line, [table], mode, regularSpace), outputType)
+						postProcessUnicode(translateText(line, [table], mode, useRegularSpace), outputType)
 						for line in lines
 					)
 				case _:
 					raise NotImplementedError
 			if exportType == ExportType.FILE:
-				_filename = self._exportToFile(value, outputType)
+				filename = self._exportToFile(value, outputType)
+				if filename is None:
+					return
+				# Translators: This is the message when the result has been saved to a file.
+				wx.CallLater(100, message, _("Result saved to {path}").format(path=filename))
 			else:
-				copyToClip(value)
+				if not copyToClip(value):
+					# Translators: Error message displayed when the result can't be copied to the clipboard.
+					raise ValueError(_("Could not copy the result to the clipboard."))
 				# Translators: This is the message when unicode text has been copied to the clipboard.
 				wx.CallLater(100, message, _("Result copied to clipboard ready for you to paste."))
 		except ValueError as e:
-			gui.messageBox(e.args[0], _("Error"), style=wx.OK | wx.ICON_ERROR, parent=self)
+			MessageDialog(self, e.args[0], _("Error"), dialogType=DialogType.ERROR).ShowModal()
 			return
 		_Cache.inputType = inputType
 		_Cache.outputType = outputType

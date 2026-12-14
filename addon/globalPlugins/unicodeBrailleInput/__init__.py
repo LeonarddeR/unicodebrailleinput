@@ -44,9 +44,10 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 		description=_("Displays a dialog to enter braille in numeric form."),
 		gesture="kb:NVDA+control+i",
 	)
+	@gui.blockAction.when(gui.blockAction.Context.SECURE_MODE)
 	def script_brailleInput2Unicode(self, _gesture):
 		assert gui.mainFrame is not None
-		gui.mainFrame._popupSettingsDialog(interface.BrailleInputDialog)
+		gui.mainFrame.popupSettingsDialog(interface.BrailleInputDialog)
 
 	def terminate(self):
 		with contextlib.suppress(Exception):

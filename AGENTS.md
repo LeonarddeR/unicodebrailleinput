@@ -4,7 +4,7 @@ This file provides guidance to AI coding agents when working with code in this r
 
 ## Project
 
-Unicode Braille Input: NVDA add-on that converts typed braille into Unicode braille, ASCII braille (BRF) or NABCC, and copies the result to the clipboard or writes it to a file. Input is either numeric dot patterns (`1345-1236-145-1`) or normal text translated through the current braille input or output table. Min NVDA 2024.3, Python 3.13.
+Unicode Braille Input: NVDA add-on that converts typed braille into Unicode braille, ASCII braille (BRF) or NABCC, and copies the result to the clipboard or writes it to a file. Input is either numeric dot patterns (`1345-1236-145-1`) or normal text translated through the current braille input or output table. Min NVDA 2025.1, Python 3.13.
 
 Sibling source repos (paths relative to this repo):
 
