@@ -214,12 +214,17 @@ class BrailleInputDialog(gui.SettingsDialog):
 
 	def makeSettings(self, sizer):
 		sizerHelper = gui.guiHelper.BoxSizerHelper(self, sizer=sizer)
-		self._brailleTextEdit = sizerHelper.addLabeledControl(
-			# Translators: the label of the edit field.
-			_("&Input:"),
-			wx.TextCtrl,
+		inputSizer = wx.BoxSizer(wx.VERTICAL)
+		# Translators: the label of the edit field.
+		inputSizer.Add(wx.StaticText(self, label=_("&Input:")))
+		inputSizer.AddSpacer(gui.guiHelper.SPACE_BETWEEN_ASSOCIATED_CONTROL_VERTICAL)
+		self._brailleTextEdit = wx.TextCtrl(
+			self,
 			style=wx.TE_MULTILINE,
+			size=self.scaleSize((400, 150)),  # ty: ignore[invalid-argument-type]
 		)
+		inputSizer.Add(self._brailleTextEdit, flag=wx.EXPAND, proportion=1)
+		sizerHelper.addItem(inputSizer, flag=wx.EXPAND, proportion=1)
 
 		self.importButton = wx.Button(
 			self,
