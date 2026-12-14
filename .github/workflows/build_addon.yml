@@ -23,13 +23,13 @@ jobs:
       uses: actions/checkout@v7
     - name: Prepare NVDA source for ty
       id: nvda
-      uses: LeonarddeR/prepare-nvda-source@4f9e3b5321987e9db1cbb7c778bfff951629fa28
+      uses: bramd/prepare-nvda-source@v2
       with:
         nvda-ref: master
         path: ../nvda
         github-token: ${{ github.token }}
     - name: Install uv
-      uses: astral-sh/setup-uv@v10.0.1
+      uses: astral-sh/setup-uv@v10.4.2
       with:
         enable-cache: true
     - name: Add NVDA's gettext tools to PATH

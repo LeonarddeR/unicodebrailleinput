@@ -27,7 +27,7 @@ Toolchain: `uv` + SCons. Run from repo root.
 
 Git hooks run via **prek** (Rust pre-commit alternative; config in `prek.toml`). Run `uv run prek install -f` once to wire the git hooks.
 
-Type checking uses **ty** (`[tool.ty]` in `pyproject.toml`), scoped to `addon/` + `buildVars.py`. `wx` resolves from the `wxPython` dev dependency, pinned to the 4.2.x series NVDA bundles rather than the latest release.
+Type checking uses **ty** (`[tool.ty]` in `pyproject.toml`), scoped to `addon/` + `buildVars.py`. `wx` resolves from the `wxPython` dev dependency, pinned to the version NVDA master pins.
 
 Indentation is **tabs** (ruff `indent-style=tab`, `W191` ignored). Line length 110.
 
