@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en">
-<file id="readme.md" original="https://raw.githubusercontent.com/LeonarddeR/unicodebrailleinput/aca4aa29a68d1c2060fca57e421afd9327e2e4ee/readme.md">
+<file id="readme.md" original="https://raw.githubusercontent.com/LeonarddeR/unicodebrailleinput/c6727809395511e7a0c64f653fe7e702312c4464/readme.md">
 <skeleton>
 # $(ID:750f8f7b-3ac5-4435-a9fc-798e679da307)
 
@@ -33,6 +33,21 @@ $(ID:fcdccc76-1ba2-49f6-acab-58ad30138241)
   * $(ID:6efa1e65-f39c-4934-8255-f15f507f5df9)
 
 ## $(ID:a631fe4a-1dac-48f4-a442-4909d1e23ebb)
+
+### $(ID:ae9c2e50-8b95-488a-9a8e-dc436267db01)
+
+* $(ID:d08d4266-02d6-4aa1-8c34-72ed40843032)
+* $(ID:1a8dc316-4178-42e4-8fe1-e665f0f609ed)
+* $(ID:f52e94bf-d8eb-4315-b4a7-13e479c8a036)
+* $(ID:fefc456e-08b7-4f02-8621-351c5a24c508)
+* $(ID:1b12b6e7-562c-4535-b554-7c0d7dc01b57)
+* $(ID:c0051e8f-9c6a-4a99-980c-a977181b6874)
+* $(ID:56f49cd9-85e5-4dff-99fd-e07756b3b5b8)
+* $(ID:c0b94c7e-5d7f-4822-a16b-68f0917a946d)
+* $(ID:a7c4102c-76ec-4750-bc67-46457de6844b)
+* $(ID:24061526-9c3b-4952-aee8-335ff8d104ba)
+* $(ID:4556334d-5695-41ef-9a95-01d7ede98fbd)
+* $(ID:74570eb9-27b3-4b69-98a0-95b16530222b)
 
 ### $(ID:858e5be5-7408-453a-8d80-3c775c5dec41)
 
@@ -270,9 +285,126 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 <source>Changes</source>
 </segment>
 </unit>
-<unit id="858e5be5-7408-453a-8d80-3c775c5dec41">
+<unit id="ae9c2e50-8b95-488a-9a8e-dc436267db01">
 <notes>
 <note appliesTo="source">line: 34</note>
+<note appliesTo="source">prefix: ### </note>
+</notes>
+<segment>
+<source>Changes for 5.1</source>
+</segment>
+</unit>
+<unit id="d08d4266-02d6-4aa1-8c34-72ed40843032">
+<notes>
+<note appliesTo="source">line: 36</note>
+<note appliesTo="source">prefix: * </note>
+</notes>
+<segment>
+<source>The add-on now requires NVDA 2025.1 or newer</source>
+</segment>
+</unit>
+<unit id="1a8dc316-4178-42e4-8fe1-e665f0f609ed">
+<notes>
+<note appliesTo="source">line: 37</note>
+<note appliesTo="source">prefix: * </note>
+</notes>
+<segment>
+<source>The dialog no longer opens on secure screens.</source>
+</segment>
+</unit>
+<unit id="f52e94bf-d8eb-4315-b4a7-13e479c8a036">
+<notes>
+<note appliesTo="source">line: 38</note>
+<note appliesTo="source">prefix: * </note>
+</notes>
+<segment>
+<source>The option to type text according to the braille input table is available again.</source>
+</segment>
+</unit>
+<unit id="fefc456e-08b7-4f02-8621-351c5a24c508">
+<notes>
+<note appliesTo="source">line: 39</note>
+<note appliesTo="source">prefix: * </note>
+</notes>
+<segment>
+<source>Errors during import and export are now reported.</source>
+</segment>
+</unit>
+<unit id="1b12b6e7-562c-4535-b554-7c0d7dc01b57">
+<notes>
+<note appliesTo="source">line: 40</note>
+<note appliesTo="source">prefix: * </note>
+</notes>
+<segment>
+<source>Converting the braille space to an ASCII space no longer garbles BRF and NABCC output.</source>
+</segment>
+</unit>
+<unit id="c0051e8f-9c6a-4a99-980c-a977181b6874">
+<notes>
+<note appliesTo="source">line: 41</note>
+<note appliesTo="source">prefix: * </note>
+</notes>
+<segment>
+<source>Cancelling the save dialog no longer closes the dialog.</source>
+</segment>
+</unit>
+<unit id="56f49cd9-85e5-4dff-99fd-e07756b3b5b8">
+<notes>
+<note appliesTo="source">line: 42</note>
+<note appliesTo="source">prefix: * </note>
+</notes>
+<segment>
+<source>NVDA now reports where the result was saved.</source>
+</segment>
+</unit>
+<unit id="c0b94c7e-5d7f-4822-a16b-68f0917a946d">
+<notes>
+<note appliesTo="source">line: 43</note>
+<note appliesTo="source">prefix: * </note>
+</notes>
+<segment>
+<source>An error is now shown when there is nothing to convert or when the result can't be copied to the clipboard.</source>
+</segment>
+</unit>
+<unit id="a7c4102c-76ec-4750-bc67-46457de6844b">
+<notes>
+<note appliesTo="source">line: 44</note>
+<note appliesTo="source">prefix: * </note>
+</notes>
+<segment>
+<source>Importing a file that isn't UTF-8 now shows an error.</source>
+</segment>
+</unit>
+<unit id="24061526-9c3b-4952-aee8-335ff8d104ba">
+<notes>
+<note appliesTo="source">line: 45</note>
+<note appliesTo="source">prefix: * </note>
+</notes>
+<segment>
+<source>Pressing Enter on a button now activates that button.</source>
+</segment>
+</unit>
+<unit id="4556334d-5695-41ef-9a95-01d7ede98fbd">
+<notes>
+<note appliesTo="source">line: 46</note>
+<note appliesTo="source">prefix: * </note>
+</notes>
+<segment>
+<source>Importing a file no longer changes the chosen text input type.</source>
+</segment>
+</unit>
+<unit id="74570eb9-27b3-4b69-98a0-95b16530222b">
+<notes>
+<note appliesTo="source">line: 47</note>
+<note appliesTo="source">prefix: * </note>
+</notes>
+<segment>
+<source>The Import button no longer overlaps the input field.</source>
+</segment>
+</unit>
+<unit id="858e5be5-7408-453a-8d80-3c775c5dec41">
+<notes>
+<note appliesTo="source">line: 49</note>
 <note appliesTo="source">prefix: ### </note>
 </notes>
 <segment>
@@ -281,7 +413,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="33b73961-1051-46ed-aaf7-9152d382e607">
 <notes>
-<note appliesTo="source">line: 36</note>
+<note appliesTo="source">line: 51</note>
 <note appliesTo="source">prefix: * </note>
 </notes>
 <segment>
@@ -290,7 +422,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="ecf5815a-da6b-4ae0-a7d9-4d49023a6058">
 <notes>
-<note appliesTo="source">line: 37</note>
+<note appliesTo="source">line: 52</note>
 <note appliesTo="source">prefix: * </note>
 </notes>
 <segment>
@@ -299,7 +431,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="37ebbff7-863f-4da5-89f5-aa9eec1e7abc">
 <notes>
-<note appliesTo="source">line: 38</note>
+<note appliesTo="source">line: 53</note>
 <note appliesTo="source">prefix: * </note>
 </notes>
 <segment>
@@ -308,7 +440,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="dd34f2b7-ccf7-4c64-9e2b-4ba80beb49b1">
 <notes>
-<note appliesTo="source">line: 40</note>
+<note appliesTo="source">line: 55</note>
 <note appliesTo="source">prefix: ### </note>
 </notes>
 <segment>
@@ -317,7 +449,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="4ed2ee70-4161-4d27-8cb6-ba64cd88c961">
 <notes>
-<note appliesTo="source">line: 42</note>
+<note appliesTo="source">line: 57</note>
 <note appliesTo="source">prefix: * </note>
 </notes>
 <segment>
@@ -326,7 +458,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="0b7694d3-635e-4aa1-bf13-393bca891abb">
 <notes>
-<note appliesTo="source">line: 43</note>
+<note appliesTo="source">line: 58</note>
 <note appliesTo="source">prefix: * </note>
 </notes>
 <segment>
@@ -335,7 +467,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="41b07ef2-5dbb-467f-8e80-813302145c69">
 <notes>
-<note appliesTo="source">line: 45</note>
+<note appliesTo="source">line: 60</note>
 <note appliesTo="source">prefix: ### </note>
 </notes>
 <segment>
@@ -344,7 +476,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="674052ea-a2d8-45df-bffc-a885de42fce5">
 <notes>
-<note appliesTo="source">line: 47</note>
+<note appliesTo="source">line: 62</note>
 <note appliesTo="source">prefix: * </note>
 </notes>
 <segment>
@@ -353,7 +485,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="96449d91-6883-4c27-a431-c30c15dc5de8">
 <notes>
-<note appliesTo="source">line: 48</note>
+<note appliesTo="source">line: 63</note>
 <note appliesTo="source">prefix: * </note>
 </notes>
 <segment>
@@ -362,7 +494,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="32b2ff7a-6903-406e-b3c4-3e345a47f6f1">
 <notes>
-<note appliesTo="source">line: 50</note>
+<note appliesTo="source">line: 65</note>
 <note appliesTo="source">prefix: ### </note>
 </notes>
 <segment>
@@ -371,7 +503,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="fcc7d6e1-1fa0-452c-af51-62efcc36ca39">
 <notes>
-<note appliesTo="source">line: 52</note>
+<note appliesTo="source">line: 67</note>
 <note appliesTo="source">prefix: * </note>
 </notes>
 <segment>
@@ -380,7 +512,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="e19ba691-93e5-4327-aa8d-0d9b8249cfb4">
 <notes>
-<note appliesTo="source">line: 54</note>
+<note appliesTo="source">line: 69</note>
 <note appliesTo="source">prefix: ### </note>
 </notes>
 <segment>
@@ -389,7 +521,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="5c8d572a-b6be-4d5f-a6f2-90d0c6f0ba5b">
 <notes>
-<note appliesTo="source">line: 56</note>
+<note appliesTo="source">line: 71</note>
 <note appliesTo="source">prefix: * </note>
 </notes>
 <segment>
@@ -398,7 +530,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="d9fd6964-fd97-4d19-8910-0ad3c5bfeec8">
 <notes>
-<note appliesTo="source">line: 58</note>
+<note appliesTo="source">line: 73</note>
 <note appliesTo="source">prefix: ### </note>
 </notes>
 <segment>
@@ -407,7 +539,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="7a21c7b3-185d-4b5c-8ae5-d42c11e23e60">
 <notes>
-<note appliesTo="source">line: 60</note>
+<note appliesTo="source">line: 75</note>
 <note appliesTo="source">prefix: * </note>
 </notes>
 <segment>
@@ -416,7 +548,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="adb8f6b7-7e21-42eb-ae46-8bf9866f120c">
 <notes>
-<note appliesTo="source">line: 61</note>
+<note appliesTo="source">line: 76</note>
 <note appliesTo="source">prefix: * </note>
 </notes>
 <segment>
@@ -425,7 +557,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="c3c7e24d-f80f-46cb-a5b9-7e8442ae3d7f">
 <notes>
-<note appliesTo="source">line: 62</note>
+<note appliesTo="source">line: 77</note>
 <note appliesTo="source">prefix: * </note>
 </notes>
 <segment>
@@ -434,7 +566,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="3f813703-4fa2-435a-a592-638419101fdd">
 <notes>
-<note appliesTo="source">line: 64</note>
+<note appliesTo="source">line: 79</note>
 <note appliesTo="source">prefix: ### </note>
 </notes>
 <segment>
@@ -443,7 +575,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="e7b20b5a-8df5-40c9-ba2d-a80dbc0d5937">
 <notes>
-<note appliesTo="source">line: 66</note>
+<note appliesTo="source">line: 81</note>
 <note appliesTo="source">prefix: * </note>
 </notes>
 <segment>
@@ -452,7 +584,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="e54739a3-b634-4b44-9def-73f518952105">
 <notes>
-<note appliesTo="source">line: 67</note>
+<note appliesTo="source">line: 82</note>
 <note appliesTo="source">prefix: * </note>
 </notes>
 <segment>
@@ -461,7 +593,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="1461d39a-1f4b-4dd9-8e4f-c03a3226ae80">
 <notes>
-<note appliesTo="source">line: 69</note>
+<note appliesTo="source">line: 84</note>
 <note appliesTo="source">prefix: ### </note>
 </notes>
 <segment>
@@ -470,7 +602,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="76cebb03-ae51-4353-83c4-f31cecfe4fc4">
 <notes>
-<note appliesTo="source">line: 71</note>
+<note appliesTo="source">line: 86</note>
 <note appliesTo="source">prefix: * </note>
 </notes>
 <segment>
@@ -479,7 +611,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="490457ba-1199-46a4-932c-e9c5fa9a438a">
 <notes>
-<note appliesTo="source">line: 72</note>
+<note appliesTo="source">line: 87</note>
 <note appliesTo="source">prefix: * </note>
 </notes>
 <segment>
@@ -488,7 +620,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="49979e90-2394-4805-8b5c-f592f6e1669b">
 <notes>
-<note appliesTo="source">line: 73</note>
+<note appliesTo="source">line: 88</note>
 <note appliesTo="source">prefix: * </note>
 </notes>
 <segment>
@@ -497,7 +629,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="a01c8d66-db9c-42c0-811f-92d9f1d7ab1e">
 <notes>
-<note appliesTo="source">line: 75</note>
+<note appliesTo="source">line: 90</note>
 <note appliesTo="source">prefix: ### </note>
 </notes>
 <segment>
@@ -506,7 +638,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="1b9b5bb2-87ed-46b5-921f-aad5fd443e1c">
 <notes>
-<note appliesTo="source">line: 77</note>
+<note appliesTo="source">line: 92</note>
 <note appliesTo="source">prefix: * </note>
 </notes>
 <segment>
@@ -515,7 +647,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="8d8d07e8-fa26-4e64-9c00-9a9d5f3539de">
 <notes>
-<note appliesTo="source">line: 79</note>
+<note appliesTo="source">line: 94</note>
 <note appliesTo="source">prefix: ### </note>
 </notes>
 <segment>
@@ -524,7 +656,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="2b8ff52a-a288-4f5e-8bb6-41e1bb70ac7c">
 <notes>
-<note appliesTo="source">line: 81</note>
+<note appliesTo="source">line: 96</note>
 <note appliesTo="source">prefix: * </note>
 </notes>
 <segment>
@@ -533,7 +665,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="1d7d2e11-51cf-4159-8ed6-2cf3b0db3cf4">
 <notes>
-<note appliesTo="source">line: 82</note>
+<note appliesTo="source">line: 97</note>
 <note appliesTo="source">prefix: * </note>
 </notes>
 <segment>
@@ -542,7 +674,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="cebf0733-63b6-4b70-b6cd-cdca39963150">
 <notes>
-<note appliesTo="source">line: 83</note>
+<note appliesTo="source">line: 98</note>
 <note appliesTo="source">prefix: * </note>
 </notes>
 <segment>
@@ -551,7 +683,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="08c2ddfd-7af8-4d66-8e32-a364f49cc8b7">
 <notes>
-<note appliesTo="source">line: 84</note>
+<note appliesTo="source">line: 99</note>
 <note appliesTo="source">prefix: * </note>
 </notes>
 <segment>
@@ -560,7 +692,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="1d787abf-21d2-45e0-b855-3b1b91fdd331">
 <notes>
-<note appliesTo="source">line: 85</note>
+<note appliesTo="source">line: 100</note>
 <note appliesTo="source">prefix: * </note>
 </notes>
 <segment>
@@ -569,7 +701,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="7c86c701-b8c6-427d-bc19-ac0e27c62cd0">
 <notes>
-<note appliesTo="source">line: 87</note>
+<note appliesTo="source">line: 102</note>
 <note appliesTo="source">prefix: ### </note>
 </notes>
 <segment>
@@ -578,7 +710,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="e045eaa1-bbaf-496e-ae61-a0ef45f5c1ff">
 <notes>
-<note appliesTo="source">line: 89</note>
+<note appliesTo="source">line: 104</note>
 <note appliesTo="source">prefix: * </note>
 </notes>
 <segment>
@@ -587,7 +719,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="235fdf92-c1da-422e-af97-67a3aa4965a2">
 <notes>
-<note appliesTo="source">line: 90</note>
+<note appliesTo="source">line: 105</note>
 <note appliesTo="source">prefix: * </note>
 </notes>
 <segment>
@@ -596,7 +728,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="c7b00508-bc93-4996-a321-9de9e7efc0e4">
 <notes>
-<note appliesTo="source">line: 92</note>
+<note appliesTo="source">line: 107</note>
 </notes>
 <segment>
 <source>[1]: http://addons.nvda-project.org/files/get.php?file=ubi</source>
@@ -604,7 +736,7 @@ $(ID:7647e77f-9dfa-49fa-832e-ec9e2627a846)
 </unit>
 <unit id="7647e77f-9dfa-49fa-832e-ec9e2627a846">
 <notes>
-<note appliesTo="source">line: 94</note>
+<note appliesTo="source">line: 109</note>
 </notes>
 <segment>
 <source>[2]: https://github.com/nvdaes/pcKbBrl</source>
