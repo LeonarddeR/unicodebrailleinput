@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nvdaaddons\n"
 "Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
-"POT-Creation-Date: 2026-12-14 13:31+0000\n"
-"PO-Revision-Date: 2026-12-14 13:35\n"
+"POT-Creation-Date: 2026-12-21 03:26+0000\n"
+"PO-Revision-Date: 2026-12-21 03:27\n"
 "Last-Translator: \n"
 "Language-Team: Spanish\n"
 "Language: es_ES\n"
@@ -71,79 +71,79 @@ msgid "&Input:"
 msgstr "&Entrada:"
 
 #. Translators: The label for a button to import text.
-#: addon\globalPlugins\unicodeBrailleInput\interface.py:227
+#: addon\globalPlugins\unicodeBrailleInput\interface.py:232
 msgid "I&mport..."
 msgstr "&Importar..."
 
 #. Translators: the label of the combo box to choose the input type.
-#: addon\globalPlugins\unicodeBrailleInput\interface.py:238
+#: addon\globalPlugins\unicodeBrailleInput\interface.py:243
 msgid "Input &type:"
 msgstr "&Tipo de entrada:"
 
 #. Translators: the label of the radio box to choose the output type.
-#: addon\globalPlugins\unicodeBrailleInput\interface.py:248
+#: addon\globalPlugins\unicodeBrailleInput\interface.py:253
 msgid "&Output type:"
 msgstr "Tipo de &salida:"
 
 #. Translators: Label for a checkbox, wether to use a regular space or the Braille unicode space.
-#: addon\globalPlugins\unicodeBrailleInput\interface.py:258
+#: addon\globalPlugins\unicodeBrailleInput\interface.py:263
 msgid "Convert Unicode Braille &space to ASCII space"
 msgstr "&Convertir espacio braille Unicode a espacio ASCII"
 
 #. Translators: the label of the combo box to choose the export type.
-#: addon\globalPlugins\unicodeBrailleInput\interface.py:267
+#: addon\globalPlugins\unicodeBrailleInput\interface.py:272
 msgid "&Export to:"
 msgstr "&Exportar a:"
 
 #. Translators: Label of a dialog to import a file.
-#: addon\globalPlugins\unicodeBrailleInput\interface.py:279
+#: addon\globalPlugins\unicodeBrailleInput\interface.py:284
 msgid "Import File"
 msgstr "Importar archivo"
 
 #. Translators: Reason given when an imported file is not UTF-8 text.
-#: addon\globalPlugins\unicodeBrailleInput\interface.py:293
+#: addon\globalPlugins\unicodeBrailleInput\interface.py:298
 msgid "the file is not UTF-8 text"
 msgstr ""
 
 #. Translators: Dialog text presented when NVDA can't import a file.
-#: addon\globalPlugins\unicodeBrailleInput\interface.py:302
+#: addon\globalPlugins\unicodeBrailleInput\interface.py:307
 msgid "Error importing file: {e}"
 msgstr "Error al importar el archivo: {e}"
 
 #. Translators: the title of an error message dialog
-#: addon\globalPlugins\unicodeBrailleInput\interface.py:304
-#: addon\globalPlugins\unicodeBrailleInput\interface.py:331
-#: addon\globalPlugins\unicodeBrailleInput\interface.py:386
+#: addon\globalPlugins\unicodeBrailleInput\interface.py:309
+#: addon\globalPlugins\unicodeBrailleInput\interface.py:336
+#: addon\globalPlugins\unicodeBrailleInput\interface.py:391
 msgid "Error"
 msgstr "Error"
 
 #. Translators: Label of a dialog to export a file.
-#: addon\globalPlugins\unicodeBrailleInput\interface.py:314
+#: addon\globalPlugins\unicodeBrailleInput\interface.py:319
 msgid "Export File"
 msgstr "Exportar archivo"
 
 #. Translators: Dialog text presented when NVDA can't export a file.
-#: addon\globalPlugins\unicodeBrailleInput\interface.py:329
+#: addon\globalPlugins\unicodeBrailleInput\interface.py:334
 msgid "Error exporting file: {e}"
 msgstr "Error al exportar el archivo: {e}"
 
 #. Translators: Error message displayed when the input is empty.
-#: addon\globalPlugins\unicodeBrailleInput\interface.py:358
+#: addon\globalPlugins\unicodeBrailleInput\interface.py:363
 msgid "There is nothing to convert."
 msgstr ""
 
 #. Translators: This is the message when the result has been saved to a file.
-#: addon\globalPlugins\unicodeBrailleInput\interface.py:378
+#: addon\globalPlugins\unicodeBrailleInput\interface.py:383
 msgid "Result saved to {path}"
 msgstr ""
 
 #. Translators: Error message displayed when the result can't be copied to the clipboard.
-#: addon\globalPlugins\unicodeBrailleInput\interface.py:382
+#: addon\globalPlugins\unicodeBrailleInput\interface.py:387
 msgid "Could not copy the result to the clipboard."
 msgstr ""
 
 #. Translators: This is the message when unicode text has been copied to the clipboard.
-#: addon\globalPlugins\unicodeBrailleInput\interface.py:384
+#: addon\globalPlugins\unicodeBrailleInput\interface.py:389
 msgid "Result copied to clipboard ready for you to paste."
 msgstr "Resultado copiado al portapapeles listo para ser pegado."
 

@@ -30,20 +30,20 @@
 
 ## Изменения
 
-### Changes for 5.1
+### Изменения для 5.1
 
-* The add-on now requires NVDA 2025.1 or newer
-* The dialog no longer opens on secure screens.
-* The option to type text according to the braille input table is available again.
-* Errors during import and export are now reported.
-* Converting the braille space to an ASCII space no longer garbles BRF and NABCC output.
-* Cancelling the save dialog no longer closes the dialog.
-* NVDA now reports where the result was saved.
-* An error is now shown when there is nothing to convert or when the result can't be copied to the clipboard.
-* Importing a file that isn't UTF-8 now shows an error.
-* Pressing Enter on a button now activates that button.
-* Importing a file no longer changes the chosen text input type.
-* The Import button no longer overlaps the input field.
+* Для работы дополнения теперь требуется NVDA 2025.1 или выше
+* Диалог больше не открывается на защищенных экранах.
+* Возможность ввода текста в соответствии с таблицей ввода Брайля снова доступна.
+* Теперь сообщается об ошибках, возникающих при импорте и экспорте.
+* Преобразование брайлевского пробела в пробел ASCII больше не искажает выходные данные BRF и NABCC.
+* Отмена диалога сохранения больше не приводит к его закрытию.
+* Теперь NVDA сообщает, куда был сохранён результат.
+* Теперь ошибка отображается, когда нет ничего для преобразования или когда результат не может быть скопирован в буфер обмена.
+* При импорте файла, не в формате UTF-8, теперь отображается ошибка.
+* Теперь нажатие Enter на кнопке активирует эту кнопку.
+* Импорт файла больше не изменяет выбранный тип текстового ввода.
+* Кнопка импорта больше не перекрывает поле ввода.
 
 ### Изменения для 5.0
 

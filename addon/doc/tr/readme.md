@@ -30,20 +30,20 @@ Kullanıcılar artık Braille klavye veya [PC Klavye ile Braille Girişi eklenti
 
 ## Değişiklikler
 
-### Changes for 5.1
+### 5.1 için değişiklikler
 
-* The add-on now requires NVDA 2025.1 or newer
-* The dialog no longer opens on secure screens.
-* The option to type text according to the braille input table is available again.
-* Errors during import and export are now reported.
-* Converting the braille space to an ASCII space no longer garbles BRF and NABCC output.
-* Cancelling the save dialog no longer closes the dialog.
-* NVDA now reports where the result was saved.
-* An error is now shown when there is nothing to convert or when the result can't be copied to the clipboard.
-* Importing a file that isn't UTF-8 now shows an error.
-* Pressing Enter on a button now activates that button.
-* Importing a file no longer changes the chosen text input type.
-* The Import button no longer overlaps the input field.
+* Bu eklenti artık NVDA 2025.1 veya daha yeni bir sürümünü gerektiriyor
+* Bu iletişim kutusu artık güvenli ekranlarda açılmıyor.
+* Braille girdi tablosuna göre metin yazma seçeneği tekrar kullanılabilir hale geldi.
+* İçe ve dışa aktarma sırasında oluşan hatalar artık bildiriliyor.
+* Braille boşluğunun ASCII boşluğuna dönüştürülmesi, artık BRF ve NABCC çıktılarını bozmamaktadır.
+* Kaydetme iletişim kutusunu iptal etmek artık iletişim kutusunu kapatmıyor.
+* NVDA artık sonucun nereye kaydedildiğini bildiriyor.
+* Dönüştürülecek bir şey olmadığında veya sonuç panoya kopyalanamadığında artık bir hata mesajı görüntüleniyor.
+* UTF-8 olmayan bir dosyayı içe aktardığınızda artık hata mesajı görüntüleniyor.
+* Bir düğme üzerinde Enter tuşuna basmak artık o düğmeyi etkinleştiriyor.
+* Dosya içe aktarma işlemi artık seçilen metin girdi türünü değiştirmiyor.
+* İçe Aktar düğmesi artık girdi alanının üzerine gelmiyor.
 
 ### 5.0 için değişiklikler
 
